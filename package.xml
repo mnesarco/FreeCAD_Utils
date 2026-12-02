@@ -2,14 +2,15 @@
 <package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
     <name>Mnesarco Utils</name>
     <description>A collection of tools mainly dedicated to scripting and experiments.</description>
-    <version>0.2.16</version>
-    <author email="twitter: @mnesarco">Frank Martinez</author>
-    <maintainer email="twitter: @mnesarco">Frank Martinez</maintainer>
+    <version>0.2.17</version>
+    <date>2026-12-01</date>
+    <author>Frank Martinez</author>
+    <maintainer>Frank Martinez</maintainer>
     <license file="LICENSE">GPL-3.0</license>
     <url type="repository" branch="main">https://github.com/mnesarco/FreeCAD_Utils</url>
     <url type="documentation">https://github.com/mnesarco/FreeCAD_Utils/blob/main/README.md</url>
     <icon>freecad/mnesarco/resources/icons/MnesarcoUtils.svg</icon>
     <content>
-        <!-- No Workbench or macros. This package contains some functions and general utilities -->
+        <other />
     </content>
 </package>

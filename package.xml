@@ -5,7 +5,7 @@
     <version>0.2.17</version>
     <date>2026-12-01</date>
     <author>Frank Martinez</author>
-    <maintainer>Frank Martinez</maintainer>
+    <maintainer email="mnesarco@gmail.com">Frank Martinez</maintainer>
     <license file="LICENSE">GPL-3.0</license>
     <url type="repository" branch="main">https://github.com/mnesarco/FreeCAD_Utils</url>
     <url type="documentation">https://github.com/mnesarco/FreeCAD_Utils/blob/main/README.md</url>
